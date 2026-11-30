@@ -1,0 +1,176 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+Raport z systemu zarządzania projektem zespołowym: Kolorowanie obrazków
+
+Filip Kłos
+
+Mateusz Szymczak
+
+Dariusz Odrobny
+
+\subsection{\texorpdfstring{\textbf{1. Organizacja pracy i
+narzędzia}}{1. Organizacja pracy i narzędzia}}\label{organizacja-pracy-i-narzux119dzia}
+
+Pracę w zespole organizujemy za pomocą tablicy w Trello. Na bieżąco
+rozpisujemy tam zadania, przypisujemy do nich odpowiedzialne osoby i
+ustalamy konkretne terminy. Postępy sprawdzamy co tydzień, planując
+kolejne etapy i pilnując czasu pracy w wspólnym arkuszu Excel. Wszystkie
+pliki projektu trzymamy we wspólnym repozytorium (GitHub).
+
+\subsection{\texorpdfstring{\textbf{2. Terminy i zestawienia
+statystyczne}}{2. Terminy i zestawienia statystyczne}}\label{terminy-i-zestawienia-statystyczne}
+
+\begin{itemize}
+\item
+  \textbf{Okres realizacji ujęty w raporcie:} 18.10.2026 -- 02.12.2026
+\item
+  \textbf{Liczba zarejestrowanych wpisów (zadań):} 19
+\item
+  \textbf{Łączny czas szacowany (estymata):} 40,0 h
+\item
+  \textbf{Łączny czas rzeczywisty (wykonanie):} 39,5 h
+\end{itemize}
+
+\textbf{Podsumowanie godzinowe według wykonawców}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2815}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2931}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1457}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2797}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Członek zespołu
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Liczba zadań indywidualnych
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Estymata łączna (h)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Wykonanie łączne (h)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Filip Kłos & 5 + 1 (zadanie wspólne) & 14,5 & 14,5 \\
+Mateusz Szymczak & 6 + 1 (zadanie wspólne) & 13,5 & 13 \\
+Dariusz Odrobny & 7 + 1 (zadanie wspólne) & 12 & 12 \\
+SUMA & 19 & 40 & 39,5 \\
+\end{longtable}
+
+\subsection{\texorpdfstring{\textbf{3. Szczegółowe zestawienie zadań
+(zadanie -- wykonawca -- estymata --
+wykonanie)}}{3. Szczegółowe zestawienie zadań (zadanie -- wykonawca -- estymata -- wykonanie)}}\label{szczeguxf3ux142owe-zestawienie-zadaux144-zadanie-wykonawca-estymata-wykonanie}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.4359}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2263}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1597}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1780}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Zadania
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Wykonawca
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Estymata (h)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Wykonanie (h)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Spotkanie ustalające szczegóły projektu & Wszyscy & 3 & 3 \\
+Stworzenie repozytorium oraz tablicy do podziału zadań & Mateusz
+Szymczak & 1 & 1 \\
+Wyszukanie podobnych narzędzi & Mateusz Szymczak & 1 & 1 \\
+porównanie z innymi systemami (prezentacja) & Mateusz Szymczak & 3 &
+3 \\
+Analiza tematu projektu w zakresie uwarunkowań społecznych, prawnych i
+organizacyjnych (prezentacja) & Filip Kłos & 3 & 3 \\
+analiza źródeł literaturowych (prezentacja) & Dariusz Odrobny & 3 & 3 \\
+propozycja rozwiązania postawionego problemu (prezentacja) & Dariusz
+Odrobny & 1 & 1 \\
+Wstępny test przydatności U-Net oraz bibliotek & Dariusz Odrobny & 1 &
+1 \\
+Agregacja doboru narządzi i technologii & Filip Kłos & 2 & 2 \\
+Przygotowanie pliku Excel z ewidencją czasu pracy & Filip Kłos & 0,5 &
+0,5 \\
+Zaprojektowanie loga i nazwy aplikacji (grafika wektorowa) & Filip Kłos
+& 3 & 3 \\
+Rozplanowanie pracy zespołu na kolejny tydzień & Dariusz Odrobny & 0,5 &
+0,5 \\
+Znalezienie odpowiedniego zbioru danych & Mateusz Szymczak & 1 & 1 \\
+Stworzenie projektu interfejsu aplikacji & Filip Kłos & 3 & 3 \\
+Pobranie danych & Mateusz Szymczak & 2 & 2 \\
+Przygotowanie dancyh & Mateusz Szymczak & 2,5 & 2 \\
+Przygotowanie środowiska pod implementację U-Net & Dariusz Odrobny & 0,5
+& 0,5 \\
+Implementacja U-Net & Dariusz Odrobny & 2 & 2 \\
+Test implementacji U-Net (sprawdzenie czy model jest w stanie się
+przeuczyć) & Dariusz Odrobny & 1 & 1 \\
+\end{longtable}
+
+\end{document}
