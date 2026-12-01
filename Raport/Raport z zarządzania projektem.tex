@@ -1,0 +1,186 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\textbf{Raport z zarządzania projektem: Harmonogramowanie i analiza
+pracochłonności}
+
+\textbf{1. Podział na etapy oraz korekty harmonogramu}
+
+Prace nad projektem \textbf{„Kolorowanie obrazków''} (realizowane od
+\textbf{18.10.2026} do \textbf{02.12.2026}) podzieliliśmy na trzy główne
+etapy, rozpisując je na 24 mniejsze zadania (każde od 0,5 do 3 godzin):
+
+\begin{itemize}
+\item
+  \textbf{Etap I: Analiza i dobór technologii (18.10 -- 06.11.2026)} --
+  przygotowanie repozytorium i tablicy, przegląd podobnych rozwiązań,
+  analiza źródeł, wstępne sprawdzenie biblioteki U-Net oraz wybór
+  narzędzi.
+\item
+  \textbf{Etap II: Dane i projekt interfejsu (18.11 -- 19.11.2026)} --
+  zaprojektowanie loga i widoku aplikacji oraz znalezienie, pobranie i
+  przygotowanie zbioru zdjęć do nauki modelu.
+\item
+  \textbf{Etap III: Implementacja, testy sieci i raportowanie (21.11 --
+  02.12.2026)} -- konfiguracja środowiska, napisanie modelu U-Net od
+  zera, sprawdzenie na małej próbce czy sieć poprawnie się uczy, a także
+  bieżąca aktualizacja wykresu Gantta i dokumentacji.
+\end{itemize}
+
+\textbf{Jak weryfikowaliśmy i poprawialiśmy harmonogram:} Co tydzień
+spotykaliśmy się (m.in. 18.11, 23.11 i 30.11.2026), żeby sprawdzić
+postępy i na bieżąco poprawiać tablicę w Trello.
+
+\textbf{2. Zestawienie zadań: zadanie -- wykonawca -- estymata --
+wykonanie}
+
+\begin{itemize}
+\item
+  \textbf{Liczba wpisów:} 24
+\item
+  \textbf{Łączna estymata (z uwzględnieniem pracy wspólnej):} 48,5 h
+  (Filip Kłos: 17,0 h, Mateusz Szymczak: 17,0 h, Dariusz Odrobny: 14,5
+  h)
+\item
+  \textbf{Łączne wykonanie (z uwzględnieniem pracy wspólnej):} 48,0 h
+  (Filip Kłos: 17,0 h, Mateusz Szymczak: 16,5 h, Dariusz Odrobny: 14,5
+  h)
+\item
+  \textbf{Średni czas na jeden wpis:} 1,58 h (38,0 h sumy wpisów / 24
+  wpisy -- wymóg min. 1 wpisu na 3 h jest spełniony)
+\end{itemize}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.4624}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2240}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1475}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1661}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Zadanie
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Osoba
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Estymata(h)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Wykonanie(h)~
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Spotkanie ustalające szczegóły projektu & Wszyscy & 3 & 3 \\
+Stworzenie repozytorium oraz tablicy do podziału zadań & Mateusz
+Szymczak & 1 & 1 \\
+Wyszukanie podobnych narzędzi & Mateusz Szymczak & 1 & 1 \\
+porównanie z innymi systemami (prezentacja) & Mateusz Szymczak & 3 &
+3 \\
+Analiza tematu projektu w zakresie uwarunkowań społecznych, prawnych i
+organizacyjnych (prezentacja) & Filip Kłos & 3 & 3 \\
+analiza źródeł literaturowych (prezentacja) & Dariusz Odrobny & 3 & 3 \\
+spotkanie organizacyjne na temat prezentacji & Wszyscy & 0,5 & 0,5 \\
+propozycja rozwiązania postawionego problemu (prezentacja) & Dariusz
+Odrobny & 1 & 1 \\
+Wstępny test przydatności U-Net oraz bibliotek & Dariusz Odrobny & 1 &
+1 \\
+Agregacja doboru narządzi i technologii & Filip Kłos & 2 & 2 \\
+Przygotowanie pliku Excel z ewidencją czasu pracy & Filip Kłos & 0,5 &
+0,5 \\
+Zaprojektowanie loga i nazwy aplikacji (grafika wektorowa) & Filip Kłos
+& 3 & 3 \\
+Rozplanowanie pracy zespołu na kolejny tydzień & Wszyscy & 0,5 & 0,5 \\
+Znalezienie odpowiedniego zbioru danych & Mateusz Szymczak & 1 & 1 \\
+Stworzenie projektu interfejsu aplikacji & Filip Kłos & 3 & 3 \\
+Pobranie danych & Mateusz Szymczak & 2,5 & 2 \\
+Przygotowanie dancyh & Mateusz Szymczak & 2 & 2 \\
+Przygotowanie środowiska pod implementację U-Net & Dariusz Odrobny & 0,5
+& 0,5 \\
+Koordynacja pracy zespołu na kolejny tydzień & Wszyscy & 0,5 & 0,5 \\
+Implementacja U-Net & Dariusz Odrobny & 2 & 2 \\
+Test implementacji U-Net (sprawdzenie czy model jest w stanie się
+przeuczyć) & Dariusz Odrobny & 1 & 1 \\
+Spotkanie ustalające szczegóły projektu, wymiana informacji & Wszyscy &
+1 & 1 \\
+Stworzenie raportu: Wykorzystanie narzędzi pracy zespołowej & Mateusz
+Szymczak & 1 & 1 \\
+Uaktualnienie i analiza wykresu Grantta & Dariusz Odrobny & 0,5 & 0,5 \\
+\end{longtable}
+
+\textbf{3. Skąd wzięły się różnice między planem a wykonaniem?}
+
+Nasze szacunki były bardzo celne -- z zaplanowanych 48,5 godziny wyszło
+łącznie 48,0 godzin, czyli zaoszczędziliśmy pół godziny. Wzięło się to z
+trzech powodów:
+
+\begin{itemize}
+\item
+  Szybsze pobranie danych: Udało się znaleźć bardzo dobry, gotowy zbiór
+  danych z szybkiego źródła, więc zamiast zakładanych 2,5 godziny,
+  pobieranie i sprawdzenie zdjęć zajęło tylko 2 godziny.
+\item
+  Sprawdzenie narzędzi na starcie: Biblioteki pod sieć U-Net
+  przetestowaliśmy już na początku, więc przy samym pisaniu kodu
+  wszystko działało od razu i nie traciliśmy czasu na błędy.
+\end{itemize}
+
+\end{document}
